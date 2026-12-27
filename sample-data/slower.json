@@ -1,0 +1,1 @@
+{"label":"slower","results":[{"name":"sort_500k","timeMs":41},{"name":"sum_500k","timeMs":1.2},{"name":"matrix_mul_256","timeMs":26}]}
