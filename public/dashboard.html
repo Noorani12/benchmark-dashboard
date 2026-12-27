@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Benchmark Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <header><h1>Benchmark Tracker</h1><button id="logout" class="secondary">Log out</button></header>
+    <section class="controls">
+      <label>Upload run (JSON) <input type="file" id="file" accept=".json,application/json"></label>
+      <label>Run <select id="runs"></select></label>
+      <label>Warn if slower by (%) <input id="threshold" type="number" min="0" max="1000" value="5"></label>
+      <button id="setBaseline">Set as baseline</button>
+    </section>
+    <p id="message" role="status"></p>
+    <div class="scroll"><table>
+      <thead><tr><th>Benchmark</th><th>Baseline (ms)</th><th>This run (ms)</th><th>Change</th><th>Status</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div class="chart"><canvas id="chart"></canvas></div>
+  </main>
+  <script src="vendor/chart.umd.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

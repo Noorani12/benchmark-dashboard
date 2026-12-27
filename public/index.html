@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Benchmark Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="narrow">
+    <h1>Benchmark Tracker</h1>
+    <form id="authForm">
+      <label>Username <input id="username" name="username" required minlength="3" maxlength="30" autocomplete="username"></label>
+      <label>Password <input id="password" name="password" type="password" required minlength="8" autocomplete="current-password"></label>
+      <button value="login">Log in</button>
+      <button value="register" class="secondary">Create account</button>
+      <p id="message" role="alert"></p>
+    </form>
+  </main>
+  <script src="js/auth.js"></script>
+</body>
+</html>

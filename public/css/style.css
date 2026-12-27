@@ -1,0 +1,25 @@
+:root { --ink: #101c2c; --muted: #5b6b7f; --line: #dbe2ea; --blue: #14508c; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); background: #eef2f6; }
+main { max-width: 1000px; margin: auto; padding: 24px 16px 48px; }
+h1 { margin: 0; font-size: 1.6rem; letter-spacing: -0.02em; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 18px 22px; border-radius: 10px; background: var(--ink); color: #fff; }
+.narrow { max-width: 400px; margin-top: 10vh; padding: 32px; background: #fff; border: 1px solid var(--line); border-top: 6px solid var(--blue); border-radius: 10px; }
+.narrow h1 { margin-bottom: 20px; }
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 4px; color: var(--muted); font-size: 0.9rem; min-width: 0; }
+input, select, button { font: inherit; color: var(--ink); padding: 9px 12px; border: 1px solid #b6c2cf; border-radius: 6px; background: #fff; max-width: 100%; }
+button { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; cursor: pointer; }
+button:hover { filter: brightness(1.12); }
+button.secondary { background: #fff; color: var(--blue); }
+:focus-visible { outline: 3px solid #5b9bd8; outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; gap: 16px; align-items: end; margin-top: 16px; padding: 18px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+#message { min-height: 1.5em; font-weight: 600; }
+.scroll { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 11px 16px; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
+th { color: var(--muted); font-size: 0.85rem; background: #f7f9fb; }
+th:first-child, td:first-child { text-align: left; }
+tbody tr:last-child td { border-bottom: 0; }
+tr.slow { background: #fdecea; color: #9b1c12; font-weight: 600; }
+.chart { position: relative; height: 360px; margin-top: 16px; padding: 16px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
