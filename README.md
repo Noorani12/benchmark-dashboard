@@ -2,7 +2,7 @@
 
 Track C++ benchmark timings, compare them with a baseline and spot slowdowns.
 
-**Live demo:** ADD_YOUR_RENDER_LINK (free hosting: the first load may take a minute)
+**Live demo:** (https://benchmark-dashboard-p6n1.onrender.com/) (free hosting: the first load may take a minute)
 
 ![Dashboard](screenshots/dashboard.png)
 
